@@ -1,0 +1,8 @@
+Psi: r -> s strictly increasing on the blend: true (min of rho_b - r drho_b/dr >= 0.005)
+[I] SOS certificates: decrease (17) on Omega with eps = 0.9800: true (355084 boxes) | h > 0 on A: true (h >= 2.044) | V > l off A: true | 362252 boxes, 4 s
+[I] mu = 0.7600, eps = 0.9800, eta = 5.40e-05: VERIFIED | boxes 176292 (verified 89708, outside Omega 1510, failed 0) | c <= 4.4246e-03 (l = 2.8734, c/l = 1.54e-03) | tube |s-1| <= 9.40e-04, in x <= 2.24e-03 | 78 s
+[O] SOS certificates: decrease (17) on Omega with eps = 0.3400: true (20204 boxes) | h > 0 on A: true (h >= 0.981) | V > l off A: true | 32064 boxes, 5 s
+[O] mu = 0.3370, eps = 0.3400, eta = 5.40e-05: VERIFIED | boxes 181368 (verified 91758, outside Omega 974, failed 0) | c <= 8.1203e-02 (l = 5.0889, c/l = 1.60e-02) | tube |s-1| <= 3.22e-02, in x <= 7.69e-02 | 373 s
+total 497 s with 32 threads
+saved result/vdp_rigorous_s240.json
+wall-clock time: 8m21.658s
