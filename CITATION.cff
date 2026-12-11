@@ -4,6 +4,7 @@ title: "CyclesROA_estimation_without_sampling"
 version: 1.0.0
 date-released: 2026-12-11
 license: MIT
+doi: "10.5281/zenodo.25086779"
 repository-code: "https://github.com/fcannoni/CyclesROA_estimation_without_sampling"
 authors:
   - family-names: Cannoni

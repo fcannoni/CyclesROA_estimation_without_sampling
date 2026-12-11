@@ -1,5 +1,7 @@
 # CyclesROA_estimation_without_sampling
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25086779.svg)](https://doi.org/10.5281/zenodo.25086779)
+
 Code for the paper
 
 > F. Cannoni, M. Pierallini, F. Angelini, M. Garabini,
