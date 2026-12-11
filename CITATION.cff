@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it and the paper below."
 title: "CyclesROA_estimation_without_sampling"
 version: 1.0.0
-date-released: 2026-12-10
+date-released: 2026-12-11
 license: MIT
 repository-code: "https://github.com/fcannoni/CyclesROA_estimation_without_sampling"
 authors:
